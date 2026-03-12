@@ -1,0 +1,26 @@
+### Explain Code
+POST http://localhost:8080/agent/code
+Content-Type: application/json
+
+{
+  "type": "explain",
+  "code": "public int add(int a, int b) { return a + b; }"
+}
+
+### Detect Bugs
+POST http://localhost:8080/agent/code
+Content-Type: application/json
+
+{
+  "type": "detect-bugs",
+  "code": "public int divide(int a, int b) { return a / b; }"
+}
+
+### Generate Code
+POST http://localhost:8080/agent/code
+Content-Type: application/json
+
+{
+  "type": "generate",
+  "code": "a method to reverse a string"
+}
